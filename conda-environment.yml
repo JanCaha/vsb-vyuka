@@ -40,9 +40,7 @@ dependencies:
   # SQL
   - psycopg
   # GIS
-  - qgis
-  - pdal
-  - hdf5
+  - qgis=3.44
   # install using pip
   - pip:
     # pgis2
